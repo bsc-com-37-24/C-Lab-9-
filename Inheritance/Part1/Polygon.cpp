@@ -5,3 +5,7 @@
         mHeight = height;
 
     }
+    int Polygon ::Area()
+    {
+        return 0;
+    }
